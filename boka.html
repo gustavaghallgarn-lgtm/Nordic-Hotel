@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordic Stay Hotel - Boka</title>
+  <link rel="stylesheet" href="hotelstyles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1>Nordic Stay Hotel</h1>
+      <nav>
+        <ul>
+          <li><a href="nordic.html">Start</a></li>
+          <li><a href="boka.html" class="active">Boka</a></li>
+          <li><a href="kontakta.html">Kontakta</a></li>
+          <li><a href="hitta.html">Maps</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h2>Boka ditt rum</h2>
+    <p>Fyll i formuläret nedan för att skicka en bokningsförfrågan.</p>
+
+    <form class="booking-form">
+      <label for="name">Namn</label>
+      <input type="text" id="name" name="name" placeholder="Ditt namn">
+
+      <label for="email">E-post</label>
+      <input type="email" id="email" name="email" placeholder="dinmail@example.com">
+
+      <label for="arrival">Ankomstdatum</label>
+      <input type="date" id="arrival" name="arrival">
+
+      <label for="departure">Avresedatum</label>
+      <input type="date" id="departure" name="departure">
+
+      <label for="guests">Antal gäster</label>
+      <select id="guests" name="guests">
+        <option>1 person</option>
+        <option>2 personer</option>
+        <option>3 personer</option>
+        <option>4 personer</option>
+      </select>
+
+      <label for="room">Rumstyp</label>
+      <select id="room" name="room">
+        <option>Enkelrum</option>
+        <option>Dubbelrum</option>
+        <option>Familjerum</option>
+        <option>Svit</option>
+      </select>
+
+      <button type="submit" class="btn">Skicka bokning</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Nordic Stay Hotel</h3>
+        <p>Storgatan 10, Stockholm</p>
+        <p>Telefon: 08-123 45 67</p>
+        <p>E-post: info@nordicstayhotel.se</p>
+      </div>
+
+      <div>
+        <h3>Snabblänkar</h3>
+        <p><a href="nordic.html">Start</a></p>
+        <p><a href="boka.html">Boka</a></p>
+        <p><a href="kontakta.html">Kontakta</a></p>
+        <p><a href="hitta.html">Maps</a></p>
+      </div>
+
+      <div>
+        <h3>Öppettider</h3>
+        <p>Reception: 07:00 - 22:00</p>
+        <p>Frukost: 06:30 - 10:00</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Nordic Stay Hotel</p>
+    </div>
+  </footer>
+</body>
+</html>

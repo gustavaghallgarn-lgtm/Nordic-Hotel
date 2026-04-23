@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordic Stay Hotel - Kontakta</title>
+  <link rel="stylesheet" href="hotelstyles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1>Nordic Stay Hotel</h1>
+      <nav>
+        <ul>
+          <li><a href="nordic.html">Start</a></li>
+          <li><a href="boka.html">Boka</a></li>
+          <li><a href="kontakta.html" class="active">Kontakta</a></li>
+          <li><a href="hitta.html">Maps</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h2>Kontakta oss</h2>
+    <p>Har du frågor? Kontakta oss gärna via uppgifterna nedan eller använd formuläret.</p>
+
+    <section class="contact-info">
+      <div class="card">
+        <h3>Kontaktuppgifter</h3>
+        <p><strong>Adress:</strong> Storgatan 10, Stockholm</p>
+        <p><strong>Telefon:</strong> 08-123 45 67</p>
+        <p><strong>E-post:</strong> info@nordicstay.se</p>
+      </div>
+    </section>
+
+    <form class="booking-form">
+      <label for="contact-name">Namn</label>
+      <input type="text" id="contact-name" name="contact-name" placeholder="Ditt namn">
+
+      <label for="contact-email">E-post</label>
+      <input type="email" id="contact-email" name="contact-email" placeholder="dinmail@example.com">
+
+      <label for="message">Meddelande</label>
+      <textarea id="message" name="message" rows="6" placeholder="Skriv ditt meddelande här"></textarea>
+
+      <button type="submit" class="btn">Skicka meddelande</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Nordic Stay Hotel</h3>
+        <p>Storgatan 10, Stockholm</p>
+        <p>Telefon: 08-123 45 67</p>
+        <p>E-post: info@nordicstayhotel.se</p>
+      </div>
+
+      <div>
+        <h3>Snabblänkar</h3>
+        <p><a href="nordic.html">Start</a></p>
+        <p><a href="boka.html">Boka</a></p>
+        <p><a href="kontakta.html">Kontakta</a></p>
+        <p><a href="hitta.html">Maps</a></p>
+      </div>
+
+      <div>
+        <h3>Öppettider</h3>
+        <p>Reception: 07:00 - 22:00</p>
+        <p>Frukost: 06:30 - 10:00</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Nordic Stay Hotel</p>
+    </div>
+  </footer>
+</body>
+</html>
